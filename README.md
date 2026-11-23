@@ -62,8 +62,3 @@ so ClawnCode is not my pure job.
 ## Sad Point
 who cares 😇
 
-
-
-### hi nokchan 
-<img src="TTL2.png" width=400>
-oops,, she be sleep now
