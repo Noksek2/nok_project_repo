@@ -62,3 +62,6 @@ so ClawnCode is not my pure job.
 ## Sad Point
 who cares 😇
 
+## Status
+
+<img src="nkcomf.bmp">
