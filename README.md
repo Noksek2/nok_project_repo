@@ -2,6 +2,9 @@
 My self-sufficiency programming project repository
 
 
+## Why Nok Project?
+By minimizing external library dependencies, The goal is to build my own system.
+
 
 ## List
 
@@ -28,19 +31,24 @@ Partially
 | ipariscript | 2.5/5 | C++ | short (<3 month) | stop |
 | etc | ? | ? | ? | stop or pause |
 
-## Policy in Nok Project
+
+## 
+
+
+## AI Policy in Nok Project
 1. AI Agent (Claude Code, Codex, Github Copilot, etc) Forbidden.
   
-2. LLM Chatbot use only in part
-- Search, Personal Study, Idea Review, Troubleshooting
+2. Only LLM Chatbot ok.
+- For Search, Personal Study, Idea Review, Troubleshooting.
+- Use code for reference only and avoid using them.
 
 3. AI-generated code is limited to the following.
 - Boilerplate
 - Overly repetitive code pattern
 - Documentation, Translation (.README, etc)
-- Benchmarking test, deployment phase. (ex : mystd_noksek's benchmark code)
+- Benchmarking, Test, Verification, deployment phase. (ex : mystd_noksek's benchmark code)
 
-Even in this case, Cannot directly use AI-generated code, and the source must be clearly cited. If ratios or principles are violated, the document - source code must be rewritten. Otherwise, it will be excluded from the Nok Project.
+Even in this case, the source must be clearly cited. If principles are violated, the document - source code must be rewritten. Otherwise, it will be excluded from the Nok Project.
 
 4. Code Protection Principles
 
@@ -52,16 +60,12 @@ In contrast to the Nok project, there is the `ClawnCode Project`
 
 `ClawnCode Project`  exhibits AI code generation and strong agent dependency.
 
+It's not a dislike for AI, 
+It exists to organize project productivity, practical work, and AI testing cases.
+
 https://github.com/Noksek2/ClawnCodeRepo
 
-## Why?
-By minimizing external library dependencies, The goal is to build my own system.
-
-so ClawnCode is not my pure job.
 
 ## Sad Point
 who cares 😇
-
-## Status
-
-<img src="nkcomf.bmp">
+<img src="sadchan.png">
